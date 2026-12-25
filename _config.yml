@@ -1,0 +1,39 @@
+title: Alexandre Abadie
+tagline: Technical lead for Slices IoT at Inria
+description: >-
+  Alexandre Abadie develops and maintains large-scale experimental testbeds,
+  along with open source tools and firmware for the Internet of Things at Inria.
+url: https://aabadie.github.io
+baseurl: ""
+lang: en
+author: Alexandre Abadie
+
+links:
+  - name: GitHub
+    url: https://github.com/aabadie
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/alexandreabadie
+  - name: HAL
+    url: https://hal.science/search/index?q=authIdHal_s:aabadie
+
+social:
+  name: Alexandre Abadie
+  links:
+    - https://github.com/aabadie
+    - https://www.linkedin.com/in/alexandreabadie
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - scripts
+  - tests
+  - vendor

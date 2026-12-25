@@ -1,0 +1,464 @@
+[
+  {
+    "id": "hal-05919694",
+    "title": "DotBot Simulator: A Network‐Aware Simulation of Large‐Scale Robot Swarms",
+    "authors": [
+      "Trifun Savić",
+      "Alexandre Abadie",
+      "William Pereira",
+      "Geovane Fedrecheski",
+      "Mališa Vučinić",
+      "Thomas Watteyne",
+      "Filip Maksimovic"
+    ],
+    "year": 2026,
+    "kind": "journal",
+    "venue": "Advanced Intelligent Systems",
+    "lang": "en",
+    "url": "https://hal.science/hal-05919694",
+    "doi": "10.1002/aisy.70701",
+    "pdf": "https://inria.hal.science/hal-05919694/file/savic26dotbot.pdf"
+  },
+  {
+    "id": "hal-05661394",
+    "title": "SwarmIT: Turn Your Collection of Robots into a Robust and Programmable Swarm Testbed",
+    "authors": [
+      "Alexandre Abadie",
+      "Filip Maksimovic",
+      "Geovane Fedrecheski",
+      "William Takeshi-Pereira",
+      "Mališa Vučinić",
+      "Danny Hughes",
+      "Roderich Gross",
+      "Thomas Watteyne"
+    ],
+    "year": 2026,
+    "kind": "conference",
+    "venue": "DCOSS-IoT 2026 -  22nd International Conference on Distributed Computing in Smart Systems and the Internet of Things",
+    "lang": "en",
+    "url": "https://hal.science/hal-05661394",
+    "doi": null,
+    "pdf": "https://inria.hal.science/hal-05661394/file/m51731-abadie-camera-ready.pdf"
+  },
+  {
+    "id": "hal-05333735",
+    "title": "Experimental Investigation of Bit Errors in Coexisting BLE and IEEE 802.15.4 Channels",
+    "authors": [
+      "Diego Badillo-San-Juan",
+      "Alfonso Cortes",
+      "Said Alvarado-Marin",
+      "Alexandre Abadie",
+      "Fabian Graf",
+      "Thomas Watteyne",
+      "Filip Maksimovic"
+    ],
+    "year": 2025,
+    "kind": "conference",
+    "venue": "Performance Evaluation and Modeling in Wired and Wireless Networks (PEMWN 2025)",
+    "lang": "en",
+    "url": "https://hal.science/hal-05333735",
+    "doi": null,
+    "pdf": "https://inria.hal.science/hal-05333735/file/67312X_Experimental_Investigation_of_Bit_Errors_in_Coexisting_BLE_and_IEEE_802_15_4_Channels.pdf"
+  },
+  {
+    "id": "hal-05280262",
+    "title": "Demo: Mari Allows Connecting Large Scale Robot Swarms using TSCH over BLE and Multiple Independent Gateways",
+    "authors": [
+      "Geovane Fedrecheski",
+      "Yinghao Gao",
+      "Alexandre Abadie",
+      "Said Alvarado-Marin",
+      "Mališa Vučinić",
+      "Filip Maksimovic",
+      "Thomas Watteyne"
+    ],
+    "year": 2025,
+    "kind": "conference",
+    "venue": "International Conference on Embedded Wireless Systems and Networks - EWSN 2025",
+    "lang": "en",
+    "url": "https://hal.science/hal-05280262",
+    "doi": null,
+    "pdf": "https://hal.science/hal-05280262/file/EWSN%202025%20Demo%20Mari%20Robot%20Swarms%20sep24.pdf"
+  },
+  {
+    "id": "hal-05281393",
+    "title": "An Open-Source Multi-Platform SDK for Programming SCuM",
+    "authors": [
+      "Alexandre Abadie",
+      "Titan Yuan",
+      "Thomas Watteyne",
+      "Filip Maksimovic"
+    ],
+    "year": 2025,
+    "kind": "conference",
+    "venue": "The 2025 Workshop on Crystal-Free/-Less Radio and System-based Research for IoT (CrystalFreeIoT 2025) - EWSN 2025",
+    "lang": "en",
+    "url": "https://hal.science/hal-05281393",
+    "doi": null,
+    "pdf": "https://inria.hal.science/hal-05281393/file/abadie25scumsdk-camera-ready.pdf"
+  },
+  {
+    "id": "hal-05281405",
+    "title": "A RIOT Port for the Single-Chip Mote",
+    "authors": [
+      "Alexandre Abadie",
+      "Koen Zandberg",
+      "Thomas Watteyne",
+      "Filip Maksimovic"
+    ],
+    "year": 2025,
+    "kind": "conference",
+    "venue": "The 2025 Workshop on Crystal-Free/-Less Radio and System-based Research for IoT (CrystalFreeIoT 2025) - EWSN 2025",
+    "lang": "en",
+    "url": "https://hal.science/hal-05281405",
+    "doi": null,
+    "pdf": "https://inria.hal.science/hal-05281405/file/abadie25scumriot-camera-ready.pdf"
+  },
+  {
+    "id": "hal-05117173",
+    "title": "Automatic Lighthouse Calibration Using Conics for Indoor Robot Localization",
+    "authors": [
+      "Said Alvarado-Marin",
+      "Alexandre Abadie",
+      "Martina Balbi",
+      "Thomas Watteyne",
+      "Filip Maksimovic"
+    ],
+    "year": 2025,
+    "kind": "journal",
+    "venue": "IEEE Robotics and Automation Letters",
+    "lang": "en",
+    "url": "https://hal.science/hal-05117173",
+    "doi": "10.1109/LRA.2025.3575319",
+    "pdf": "https://hal.science/hal-05117173/file/Automatic_Lighthouse_Calibration_Using_Conics_for_Indoor_Robot_Localization__RA_L_-1.pdf"
+  },
+  {
+    "id": "hal-05289043",
+    "title": "CapBot: Enabling Battery-Free Swarm Robotics",
+    "authors": [
+      "Mengyao Liu",
+      "Lowie Deferme",
+      "Tom Van Eyck",
+      "Sam Michiels",
+      "Alexandre Abadie",
+      "Said Alvarado-Marin",
+      "Filip Maksimovic",
+      "Genki Miyauchi",
+      "Jessica Jayakumar",
+      "Mohamed S. Talamali",
+      "Thomas Watteyne",
+      "Roderich Gross",
+      "Danny Hughes"
+    ],
+    "year": 2025,
+    "kind": "conference",
+    "venue": "ICRA 2025 - IEEE International Conference on Robotics & Automation",
+    "lang": "en",
+    "url": "https://hal.science/hal-05289043",
+    "doi": null,
+    "pdf": "https://hal.science/hal-05289043/file/liu25capbot.pdf"
+  },
+  {
+    "id": "hal-05289259",
+    "title": "Energy Replenishment Strategies for Robot Swarms",
+    "authors": [
+      "Genki Miyauchi",
+      "Mohamed S Talamali",
+      "Mengyao Liu",
+      "Lowie Deferme",
+      "Tom Van Eyck",
+      "Sam Michiels",
+      "Jessica Jayakumar",
+      "Alexandre Abadie",
+      "Geovane Fedrecheski",
+      "Martina Balbi",
+      "Said Alvarado-Marin",
+      "Felix Matzdorf",
+      "Julian Rau",
+      "Danny Hughes",
+      "Thomas Watteyne",
+      "Roderich Groß"
+    ],
+    "year": 2025,
+    "kind": "conference",
+    "venue": "GRC 2025 - 1st German Robotics Conference",
+    "lang": "en",
+    "url": "https://hal.science/hal-05289259",
+    "doi": "10.15131/shef.data.25561923",
+    "pdf": "https://hal.science/hal-05289259/file/miyauchi25energy.pdf"
+  },
+  {
+    "id": "hal-05024604",
+    "title": "UpGate: Low-Power and Secure Over-the-Air Hardware Reconfiguration for Deployed FPGAs",
+    "authors": [
+      "Alexandre Abadie",
+      "Alfonso Cortes-Neira",
+      "Thomas Watteyne",
+      "Filip Maksimovic"
+    ],
+    "year": 2025,
+    "kind": "conference",
+    "venue": "ICIN 2025 - 28th Conference on Innovation in Clouds, Internet and Networks",
+    "lang": "en",
+    "url": "https://hal.science/hal-05024604",
+    "doi": "10.1109/ICIN64016.2025.10942953",
+    "pdf": "https://inria.hal.science/hal-05024604/file/a4-abadie-final.pdf"
+  },
+  {
+    "id": "hal-04699710",
+    "title": "DotBot-Firmware",
+    "authors": [
+      "Alexandre Abadie",
+      "Said Alvarado-Marin",
+      "Mališa Vučinić",
+      "Trifun Savić",
+      "Thomas Watteyne",
+      "Filip Maksimovic",
+      "Diego Badillo San Juan"
+    ],
+    "year": 2024,
+    "kind": "software",
+    "venue": "",
+    "lang": "und",
+    "url": "https://hal.science/hal-04699710",
+    "doi": null,
+    "pdf": null
+  },
+  {
+    "id": "hal-04699741",
+    "title": "PyDotBot",
+    "authors": [
+      "Alexandre Abadie",
+      "Mališa Vučinić",
+      "Filip Maksimovic",
+      "Said Alvarado-Marin"
+    ],
+    "year": 2024,
+    "kind": "software",
+    "venue": "",
+    "lang": "und",
+    "url": "https://hal.science/hal-04699741",
+    "doi": null,
+    "pdf": null
+  },
+  {
+    "id": "hal-04691947",
+    "title": "QrKey",
+    "authors": [
+      "Alexandre Abadie"
+    ],
+    "year": 2024,
+    "kind": "software",
+    "venue": "",
+    "lang": "und",
+    "url": "https://hal.science/hal-04691947",
+    "doi": null,
+    "pdf": null
+  },
+  {
+    "id": "hal-04588852",
+    "title": "Qrkey: Simply and Securely Controlling Swarm Robots",
+    "authors": [
+      "Alexandre Abadie",
+      "Mališa Vučinić",
+      "Diego Badillo",
+      "Said Alvarado-Marin",
+      "Filip Maksimovic",
+      "Thomas Watteyne"
+    ],
+    "year": 2024,
+    "kind": "conference",
+    "venue": "IEEE INFOCOM 2024 - IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS)",
+    "lang": "en",
+    "url": "https://hal.science/hal-04588852",
+    "doi": "10.1109/INFOCOMWKSHPS61880.2024.10620910",
+    "pdf": "https://inria.hal.science/hal-04588852/file/abadie24qrkey_01_NetRobiCS_01_review.pdf"
+  },
+  {
+    "id": "hal-04673787",
+    "title": "Demo: DotBot, a cm-Scale, Easy-to-Use Micro-Robot for Swarm Research",
+    "authors": [
+      "Said Alvarado-Marin",
+      "Alexandre Abadie",
+      "Filip Maksimovic",
+      "Martina Balbi",
+      "Trifun Savić",
+      "Thomas Watteyne"
+    ],
+    "year": 2024,
+    "kind": "conference",
+    "venue": "\"Breaking Swarm Stereotypes Workshop\" at IEEE International Conference on Robotics and Automation (ICRA)",
+    "lang": "en",
+    "url": "https://hal.science/hal-04673787",
+    "doi": null,
+    "pdf": "https://hal.science/hal-04673787/file/Demo__DotBot__a_cm_Scale__Easy_to_Use_Micro_Robot_for_Swarm_Research__Said_Owned_.pdf"
+  },
+  {
+    "id": "hal-04581750",
+    "title": "RobOTAP: Over-the-Air Programming of Robotic Swarms",
+    "authors": [
+      "Alexandre Abadie",
+      "Said Alvarado-Marin",
+      "Filip Maksimovic",
+      "Mališa Vučinić",
+      "Thomas Watteyne"
+    ],
+    "year": 2024,
+    "kind": "conference",
+    "venue": "2024 IEEE Workshop on Crystal-Free/-Less Radio and System-Based Research for IoT (CrystalFreeIoT)",
+    "lang": "en",
+    "url": "https://hal.science/hal-04581750",
+    "doi": "10.1109/CrystalFreeIoT62484.2024.00012",
+    "pdf": "https://inria.hal.science/hal-04581750/file/abadie24robotap_CrystalFree_01_initial.pdf"
+  },
+  {
+    "id": "hal-03140370",
+    "title": "An Open Experimental Platform for Ranging, Proximity and Contact Event Tracking using Ultra-Wide-Band and Bluetooth Low-Energy",
+    "authors": [
+      "Roudy Dagher",
+      "Francois-Xavier Molina",
+      "Alexandre Abadie",
+      "Nathalie Mitton",
+      "Emmanuel Baccelli"
+    ],
+    "year": 2021,
+    "kind": "conference",
+    "venue": "CNERT 2021 - IEEE INFOCOM Workshop on Computer and Networking Experimental Research using Testbeds",
+    "lang": "en",
+    "url": "https://hal.science/hal-03140370",
+    "doi": null,
+    "pdf": "https://inria.hal.science/hal-03140370/file/1570700688.pdf"
+  },
+  {
+    "id": "inria-00626270",
+    "title": "CLARCS, a C++ Library for Automated Registration and Comparison of Surfaces: Medical Applications",
+    "authors": [
+      "Alexandre Abadie",
+      "Benoît Combès",
+      "Claire Haegelen",
+      "Sylvain Prima"
+    ],
+    "year": 2011,
+    "kind": "conference",
+    "venue": "MICCAI Workshop on Mesh Processing in Medical Image Analysis (MeshMed'2011)",
+    "lang": "en",
+    "url": "https://hal.science/inria-00626270",
+    "doi": null,
+    "pdf": "https://inria.hal.science/inria-00626270/file/meshmed-2011-final.pdf"
+  },
+  {
+    "id": "inserm-00617006",
+    "title": "Correlating Clinical Scores with Anatomical Electrodes Locations for Assessing Deep Brain Stimulation",
+    "authors": [
+      "Florent Lalys",
+      "Claire Haegelen",
+      "Alexandre Abadie",
+      "Pierre Jannin"
+    ],
+    "year": 2011,
+    "kind": "conference",
+    "venue": "IPCAI 2011",
+    "lang": "en",
+    "url": "https://hal.science/inserm-00617006",
+    "doi": "10.1007/978-3-642-21504-9_11",
+    "pdf": "https://inserm.hal.science/inserm-00617006/file/IPCAI_2011_V2.pdf"
+  },
+  {
+    "id": "inserm-00616982",
+    "title": "Validation de la Segmentation des Ganglions de la Base sur un Template IRM 3 Tesla",
+    "authors": [
+      "Claire Haegelen",
+      "Florent Lalys",
+      "Pierre Jannin",
+      "Alexandre Abadie",
+      "Louis D. Collins",
+      "Gilles Brassier",
+      "Xavier Morandi"
+    ],
+    "year": 2010,
+    "kind": "conference",
+    "venue": "Réunion de la Société de Neurochirurgie de Langue Française",
+    "lang": "fr",
+    "url": "https://hal.science/inserm-00616982",
+    "doi": null,
+    "pdf": null
+  },
+  {
+    "id": "inria-00537591",
+    "title": "Une plateforme logicielle de neurochirurgie assistée par l'image",
+    "authors": [
+      "Alexandre Abadie",
+      "Romain Carpentier",
+      "Pierre Hellier",
+      "Pierre Jannin",
+      "Jean-Yves Gauvrit",
+      "Sylma Diabara",
+      "Pierre-Louis Henaux",
+      "Laurent Riffaud",
+      "Claire Haegelen",
+      "Abderrahmane Hamlat",
+      "Gilles Brassier",
+      "Xavier Morandi"
+    ],
+    "year": 2010,
+    "kind": "conference",
+    "venue": "Congrès de la Société de Neurochirurgie de Langue Française",
+    "lang": "fr",
+    "url": "https://hal.science/inria-00537591",
+    "doi": "10.1016/j.neuchi.2010.10.019",
+    "pdf": null
+  },
+  {
+    "id": "inserm-00616979",
+    "title": "Anatomo-clinical atlases in subthalamic Deep Brain Stimulation correlating clinical data and electrode contacts coordinates",
+    "authors": [
+      "Florent Lalys",
+      "Claire Haegelen",
+      "Muriel Baillieul",
+      "Alexandre Abadie",
+      "Pierre Jannin"
+    ],
+    "year": 2010,
+    "kind": "conference",
+    "venue": "7th Annual World Congress for Brain Mapping and Image Guided Therapy, IBMISPS'2010",
+    "lang": "en",
+    "url": "https://hal.science/inserm-00616979",
+    "doi": null,
+    "pdf": "https://inserm.hal.science/inserm-00616979/file/IBMISPS_abstract.pdf"
+  },
+  {
+    "id": "inserm-00616970",
+    "title": "Post-operative assessment in Deep Brain Stimulation based on multimodal images: registration workflow and validation",
+    "authors": [
+      "Florent Lalys",
+      "Claire Haegelen",
+      "Alexandre Abadie",
+      "Pierre Jannin"
+    ],
+    "year": 2009,
+    "kind": "conference",
+    "venue": "Medical Imaging 2009: Visualization, Image-Guided Procedures, and Modeling",
+    "lang": "en",
+    "url": "https://hal.science/inserm-00616970",
+    "doi": "10.1117/12.810475",
+    "pdf": "https://inserm.hal.science/inserm-00616970/file/SPIE2009.pdf"
+  },
+  {
+    "id": "inria-00404643",
+    "title": "Analyse post-opératoire en stimulation cérébrale profonde basée sur des images multimodales : mise en place et validation des chaînes de recalage",
+    "authors": [
+      "Florent Lalys",
+      "Claire Haegelen",
+      "Alexandre Abadie",
+      "Omar El Ganaoui",
+      "Pierre Jannin"
+    ],
+    "year": 2009,
+    "kind": "conference",
+    "venue": "ORASIS'09 - Congrès des jeunes chercheurs en vision par ordinateur",
+    "lang": "fr",
+    "url": "https://hal.science/inria-00404643",
+    "doi": null,
+    "pdf": "https://inria.hal.science/inria-00404643/file/39.pdf"
+  }
+]

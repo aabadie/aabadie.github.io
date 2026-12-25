@@ -1,0 +1,11 @@
+{%- assign p = include.item -%}
+<li class="pub">
+  <a class="pub-title" href="{{ p.url }}"{% if p.lang != "en" %} lang="{{ p.lang }}"{% endif %}>{{ p.title | escape }}</a>
+  <p class="pub-authors">{{ p.authors | join: ", " | escape | replace: site.author, "<strong>Alexandre Abadie</strong>" }}</p>
+  <p class="pub-meta">
+    {%- if p.venue != "" %}<span>{{ p.venue | escape }}{% assign year = p.year | append: '' %}{% if include.year %}{% unless p.venue contains year %}, {{ year }}{% endunless %}{% endif %}</span>{% endif -%}
+    {%- if p.pdf %} <a href="{{ p.pdf }}" aria-label="PDF of {{ p.title | escape }}">PDF</a>{% endif -%}
+    {%- if p.doi %} <a href="https://doi.org/{{ p.doi }}" aria-label="DOI of {{ p.title | escape }}">DOI</a>{% endif -%}
+    {%- if p.kind != "software" %} <a href="{{ p.url }}/bibtex" aria-label="BibTeX of {{ p.title | escape }}">BibTeX</a>{% endif -%}
+  </p>
+</li>

@@ -1,0 +1,27 @@
+- title: TinyML ou quand le machine learning rencontre les microcontrôleurs
+  event: LoOPS network, in French
+  year: 2021
+  video: https://www.canal-u.tv/chaines/loops/tinyml-ou-quand-le-machine-learning-rencontre-les-microcontroleurs
+- title: "RIOT, le système d'exploitation pour l'Internet des Objets"
+  event: JDEV, Marseille, in French
+  year: 2017
+  video: https://webcast.in2p3.fr/video/riot_le_systeme_dexploitation_pour_linternet_des_objets
+- title: Cloud computing made easy with Joblib
+  event: PyParis
+  year: 2017
+  slides: /talks/pyparis-2017-joblib/
+  pdf: /talks/pyparis-2017-joblib/pyparis2017-joblib.pdf
+- title: "Python for IoT: a return of experience"
+  event: PyParis
+  year: 2017
+  slides: /talks/pyparis-2017-iot/
+  pdf: /talks/pyparis-2017-iot/pyparis2017-iot.pdf
+- title: RIOT OS and the Evolution of IoT Operating Systems & Applications
+  event: LIG, Grenoble, in French
+  year: 2017
+  video: https://videos.univ-grenoble-alpes.fr/video/19675-riot-os-and-the-evolution-of-iot-operating-systems-applications/
+- title: "Joblib: toward efficient computing, from laptop to cloud"
+  event: PyData Paris
+  year: 2016
+  slides: /talks/pydata-2016/
+  pdf: /talks/pydata-2016/pydata_joblib_abadie.pdf
