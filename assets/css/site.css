@@ -1,0 +1,117 @@
+@layer base, layout, components;
+
+@font-face {
+  font-family: "Bricolage";
+  src: url("../fonts/bricolage-latin-ext.woff2") format("woff2");
+  font-weight: 200 800;
+  font-stretch: 75% 100%;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+1E00-1E9F, U+1EF2-1EFF, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Bricolage";
+  src: url("../fonts/bricolage-latin.woff2") format("woff2");
+  font-weight: 200 800;
+  font-stretch: 75% 100%;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02DC, U+2000-206F, U+20AC, U+2122, U+2191-2193, U+2212;
+}
+
+@view-transition { navigation: auto; }
+
+@layer base {
+  :root {
+    color-scheme: light dark;
+    --mask: #0c5a3c;
+    --gold: #e3b341;
+    --silk: #f3faf5;
+    --ground: light-dark(#f4f8f5, #0a1d15);
+    --ink: light-dark(#10251b, #e2eee7);
+    --soft: light-dark(#4b6156, #9db5a8);
+    --line: light-dark(#cddcd3, #1f3d2f);
+    --link: light-dark(#0a6643, #7fd3a8);
+    --gutter: clamp(1.25rem, 5vw, 4rem);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font: 400 1.0625rem/1.55 "Bricolage", system-ui, sans-serif;
+    font-optical-sizing: auto;
+  }
+  h1, h2, h3, p, ul { margin: 0; }
+  ul { padding: 0; list-style: none; }
+  h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  a { color: var(--link); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
+}
+
+@layer layout {
+  .wrap { max-width: 72rem; margin-inline: auto; padding: clamp(3rem, 7vw, 5.5rem) var(--gutter) 0; }
+  .top {
+    display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+    gap: .25rem 2rem; padding: 1rem var(--gutter); max-width: 72rem; margin-inline: auto;
+  }
+  .top nav { display: flex; flex-wrap: wrap; gap: 0 clamp(1rem, 4vw, 1.5rem); }
+  .foot { max-width: 72rem; margin: clamp(4rem, 9vw, 7rem) auto 0; padding: 1.5rem var(--gutter) 3rem; }
+  .area, .year {
+    display: grid; gap: 1rem 3rem; padding-block: 2.25rem; border-top: 1px solid var(--line);
+  }
+  @media (min-width: 52rem) {
+    .area { grid-template-columns: 17rem minmax(0, 1fr); }
+    .year { grid-template-columns: 8rem minmax(0, 1fr); }
+  }
+}
+
+@layer components {
+  .skip { position: absolute; left: -99rem; padding: .5rem 1rem; background: var(--gold); color: #10251b; }
+  .skip:focus { left: 1rem; top: 1rem; z-index: 2; }
+  .top a { color: var(--ink); text-decoration: none; padding-block: .4rem; }
+  .top a:hover, .top a[aria-current] { text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 3px; }
+  .top-name { font-weight: 700; }
+
+  .arena { background: var(--mask); color: var(--silk); }
+  .arena canvas { display: block; width: 100%; height: clamp(15rem, min(38vw, 52svh), 30rem); touch-action: manipulation; cursor: crosshair; }
+  .arena-text { max-width: 72rem; margin-inline: auto; padding: clamp(1.25rem, 3vw, 2rem) var(--gutter) clamp(2rem, 4vw, 3rem); }
+  .arena-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; margin-top: 1.5rem; }
+  .arena h1 { font-size: clamp(2.75rem, 8.5vw, 6.5rem); font-weight: 750; font-stretch: 80%; letter-spacing: -.025em; line-height: .95; }
+  .arena p { max-width: 36rem; margin-top: 1.1rem; font-size: 1.25rem; line-height: 1.45; }
+  .arena button {
+    padding: .6rem 1.1rem; font: inherit; font-weight: 600; cursor: pointer;
+    color: #10251b; background: var(--gold); border: 0; border-radius: 99rem;
+  }
+  .arena button:hover { background: #f0c65c; }
+  .arena button:focus-visible { outline-color: var(--silk); }
+
+  .wrap > h2 { font-size: clamp(2rem, 4.5vw, 3rem); font-weight: 700; font-stretch: 85%; letter-spacing: -.02em; margin-bottom: 1.5rem; }
+  .area h2, .area h3 { font-size: 1.375rem; font-weight: 700; }
+  .period { color: var(--soft); margin-top: .3rem; }
+  .area-summary { max-width: 40rem; font-size: 1.1875rem; line-height: 1.5; }
+  .projects { display: grid; gap: 1.25rem 2.5rem; margin-top: 1.75rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+  .projects a { font-weight: 650; }
+  .projects p { color: var(--soft); }
+  .language { color: var(--soft); font-size: .9375rem; margin-left: .35rem; }
+
+  .page > h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); font-weight: 750; font-stretch: 80%; letter-spacing: -.025em; }
+  .page { padding-top: clamp(2rem, 5vw, 4rem); }
+  .page > h1 + .year, .intro + .year, .intro + .area { margin-top: 2.5rem; }
+  .intro { max-width: 40rem; margin-top: 1.25rem; font-size: 1.1875rem; }
+  .year h2 { font-size: 1.375rem; font-weight: 700; }
+  .pubs { display: grid; gap: 1.75rem; max-width: 48rem; }
+  .pub-title { font-size: 1.125rem; font-weight: 650; line-height: 1.35; }
+  .pub-authors { margin-top: .3rem; color: var(--soft); }
+  .pub-authors strong { color: var(--ink); font-weight: 650; }
+  .pub-meta { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+  .pub-meta span { flex-basis: 100%; }
+  .more { margin-top: 2rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+}
+@media print {
+  .arena canvas, .arena button, .top nav { display: none; }
+}

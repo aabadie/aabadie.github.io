@@ -1,0 +1,34 @@
+---
+title: Teaching
+permalink: /teaching/
+description: Courses and training given by Alexandre Abadie on RIOT and the Internet of Things.
+---
+<div class="wrap page">
+  <h1>Teaching</h1>
+  <p class="intro">I teach the Internet of Things and RIOT to professionals and engineering students, with exercises that run on real boards.</p>
+  {% assign material = site.data.work | where: "area", "Teaching" | first %}
+  <section class="area">
+    <h2>Online course and material</h2>
+    <ul class="pubs">
+      {% for p in material.projects %}
+      <li class="pub">
+        <a class="pub-title" href="{{ p.url }}">{{ p.name | escape }}</a>
+        <p>{{ p.text }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% for g in site.data.teaching %}
+  <section class="area">
+    <h2>{{ g.group }}</h2>
+    <ul class="pubs">
+      {% for c in g.courses %}
+      <li class="pub">
+        {% if c.url %}<a class="pub-title" href="{{ c.url }}">{{ c.title | escape }}</a>{% else %}<p class="pub-title">{{ c.title | escape }}</p>{% endif %}
+        <p class="pub-authors">{{ c.place | escape }}{% if c.period %}, {{ c.period }}{% endif %}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>

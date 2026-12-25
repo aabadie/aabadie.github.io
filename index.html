@@ -1,11 +1,61 @@
-<html>
-    <head>
-    </head>
-    <body>
-        <ul>
-            <li><a href=talks/pydata-2016/>Joblib: Toward efficient computing from laptop to cloud</a></li>
-            <li><a href=talks/pyparis-2017-iot/>Python for IoT: a return of experience</a> <a href=talks/pyparis-2017-iot/pyparis2017-iot.pdf>(PDF)</a></li>
-            <li><a href=talks/pyparis-2017-joblib/>Cloud computing made easy with Joblib</a> <a href=talks/pyparis-2017-joblib/pyparis2017-joblib.pdf>(PDF)</a></li>
-        </ul>
-    </body>
-</html>
+---
+---
+<section class="arena">
+  <canvas id="board" aria-hidden="true"></canvas>
+  <div class="arena-text">
+    <h1>Alexandre Abadie</h1>
+    <p>At Inria, I develop and maintain large-scale experimental testbeds, along with open source tools and firmware for the Internet of Things.</p>
+    <p>In the past, I also developed software and hardware for robot swarms, and medical imaging software.</p>
+    <div class="arena-controls">
+      <button id="spread" type="button" hidden>Spread the robots out</button>
+      <span id="board-hint" hidden>Or pick a point on the board to send them there.</span>
+    </div>
+  </div>
+</section>
+
+{% if site.data.experience.size > 0 %}
+<section class="wrap">
+  <h2>Experience</h2>
+  {% for e in site.data.experience %}
+  <article class="area">
+    <header><h3>{{ e.role }}</h3><p class="period">{{ e.period }}</p></header>
+    <div><p class="area-summary">{% if e.url %}<a href="{{ e.url }}">{{ e.organization }}</a>{% else %}{{ e.organization }}{% endif %}</p><p>{{ e.text }}</p></div>
+  </article>
+  {% endfor %}
+</section>
+{% endif %}
+
+<section class="wrap" id="work">
+  <h2>Work</h2>
+  {% for a in site.data.work %}
+  <article class="area">
+    <header>
+      <h3>{{ a.area }}</h3>
+      <p class="period">{{ a.period }}</p>
+    </header>
+    <div>
+      <p class="area-summary">{{ a.summary }}</p>
+      <ul class="projects">
+        {% for p in a.projects %}
+        <li>
+          <a href="{{ p.url }}">{{ p.name }}</a> <span class="language">{{ p.language }}</span>
+          <p>{{ p.text }}</p>
+        </li>
+        {% endfor %}
+      </ul>
+      {% if a.more %}<p class="more"><a href="{{ a.more.url | relative_url }}">{{ a.more.text }}</a></p>{% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</section>
+
+<section class="wrap">
+  <h2>Recent publications</h2>
+  {% assign papers = site.data.publications | where_exp: "p", "p.kind != 'software'" %}
+  <ul class="pubs">
+    {% for p in papers limit: 4 %}{% include publication.html item=p year=true %}{% endfor %}
+  </ul>
+  <p class="more"><a href="{{ '/publications/' | relative_url }}">See all {{ papers.size }} publications</a></p>
+</section>
+
+<script src="{{ '/assets/js/arena.js' | relative_url }}" type="module"></script>

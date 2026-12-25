@@ -1,0 +1,38 @@
+# Shown in the "Experience" section of the home page, most recent first.
+- role: Technical lead, Slices IoT
+  organization: Inria
+  period: since 2026
+  text: >-
+    Slices IoT is part of SLICES-FR, the French node of the European research
+    infrastructure SLICES-RI.
+- role: Research engineer, robot swarms
+  organization: Inria
+  period: 2022 to 2026
+  text: I worked on the software and hardware of DotBot, a small robot for research on swarms.
+- role: Research engineer, Internet of Things
+  organization: Inria
+  period: 2016 to 2022
+  text: >-
+    I worked on RIOT, an open source operating system for microcontrollers, and
+    on the FIT IoT-LAB testbed.
+- role: Research engineer, scientific Python
+  organization: Inria
+  period: 2015 to 2016
+  text: >-
+    I worked on two open source libraries: Joblib, for caching and parallel
+    computing, and Nilearn, for machine learning on brain images.
+- role: Founding engineer
+  organization: Therapixel
+  url: https://www.therapixel.com/
+  period: 2012 to 2015
+  text: >-
+    A medical imaging startup, created out of Inria in 2013. I was part of the initial team
+    of five. Its first product let surgeons browse medical images in the
+    operating room without touching a screen.
+- role: Software developer
+  organization: University of Rennes
+  period: 2006 to 2012
+  text: >-
+    I developed software platforms for image-guided neurosurgery. From 2010 to
+    2012, I also worked on <a href="https://github.com/medInria/medInria-public">medInria</a>,
+    an open source application to view and process medical images.

@@ -1,0 +1,33 @@
+# Groups of the Teaching page. The material comes from the Teaching area of work.yml.
+- group: Professional training
+  courses:
+    - title: "RIOT, l'OS adapté à l'Internet des objets"
+      place: Inria Academy
+      period: 2021 to 2025
+    - title: "Initiation à RIOT"
+      place: Cap'Tronic
+      period: 2018 to 2019
+- group: Engineering schools
+  courses:
+    - title: "Électronique de systèmes de communication"
+      place: ENSEA, with Cedric Adjih
+      period: 2018 to 2023
+    - title: "TP Internet des objets (802.15.4 et LoRaWAN)"
+      place: "Télécom SudParis"
+      period: 2019 to 2023
+    - title: "Systèmes embarqués et Internet des objets, session Introduction à RIOT"
+      place: "CentraleSupélec, Rennes"
+      period: 2020 to 2021
+    - title: "Réseaux mobiles et Internet des objets"
+      place: "Télécom Paris"
+      period: 2018 to 2019
+- group: Workshops
+  courses:
+    - title: IoT Security with Microcontrollers and RIOT
+      place: "Tutorial at IEEE EuroS&P, with Emmanuel Baccelli, Francisco Molina and Koen Zandberg"
+      period: 2020
+      url: https://future-proof-iot.github.io/Tutorial/
+    - title: LoRaWAN and RIOT
+      place: Inria Saclay
+      period: 2018
+      url: https://sed.saclay.inria.fr/formations/2018-07-10-lorawan/
