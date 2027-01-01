@@ -36,10 +36,6 @@
       url: https://github.com/murdock-ng/murdock
       language: Python
       text: Un serveur d'intégration continue pour les projets GitHub, avec suivi des tâches en direct. J'en suis le principal contributeur.
-    - name: riotgen
-      url: https://github.com/aabadie/riot-generator
-      language: Python
-      text: Génère le squelette d'applications, de cartes et de pilotes pour RIOT.
 
 - area: Enseignement
   id: teaching
