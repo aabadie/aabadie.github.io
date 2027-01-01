@@ -31,7 +31,7 @@ jobs:
         env:
           JEKYLL_ENV: production
       - run: python -m unittest discover -s tests
-      - run: node --test tests/swarm.test.mjs
+      - run: node --test tests/*.test.mjs
       - uses: actions/upload-pages-artifact@v3
 
   deploy:

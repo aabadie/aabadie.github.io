@@ -1,7 +1,8 @@
 # Personal website of Alexandre Abadie
 
-Static site built with Jekyll 4. No Node packages: plain modern CSS and three
-small JavaScript modules for the circuit board on the home page:
+Static site built with Jekyll 4. No Node packages: plain modern CSS, a script
+that picks the language (`assets/js/language.js`), and three small JavaScript
+modules for the circuit board on the home page:
 
 - `assets/js/board.js` places the parts and routes the tracks
 - `assets/js/swarm.js` moves the robots along the tracks and relays messages
@@ -26,7 +27,8 @@ Then open http://localhost:4000.
 | Titles and labels | `_data/strings.yml` (both languages)               |
 | Name and links    | `_config.yml`                                      |
 
-The site is in English, with a French version under `/fr/`. Both use the same
+The site is in English, with a French version under `/fr/`. It opens in the
+language of the browser until the visitor picks one. Both versions use the same
 templates, in `_includes/pages/`. When you add an entry in `_data/en/`, add its
 translation at the same place in `_data/fr/`: the tests check that both match.
 
@@ -34,7 +36,7 @@ translation at the same place in `_data/fr/`: the tests check that both match.
 
     bundle exec jekyll build
     python3 -m unittest discover -s tests
-    node --test tests/swarm.test.mjs
+    node --test tests/*.test.mjs
 
 ## Deploy
 

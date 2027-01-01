@@ -17,6 +17,7 @@
 {%- else %}
   {%- assign path = "/" %}
 {%- endif %}
+  <script src="{{ '/assets/js/language.js' | relative_url }}"></script>
 </head>
 <body>
   <a class="skip" href="#content">{{ t.skip }}</a>
@@ -31,8 +32,9 @@
     </nav>
     <nav class="languages" aria-label="{{ t.language }}">
       <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.25" ry="9.5"/><path d="M2.5 12h19M4 7h16M4 17h16"/></svg>
-      <a href="{{ path | relative_url }}" lang="en" hreflang="en"{% if page.lang == "en" %} aria-current="true"{% endif %}>English</a>
-      <a href="{{ path | prepend: '/fr' | relative_url }}" lang="fr" hreflang="fr"{% if page.lang == "fr" %} aria-current="true"{% endif %}>Français</a>
+      <a href="{{ path | prepend: '/fr' | relative_url }}" lang="fr" hreflang="fr" aria-label="{{ site.data.strings.fr.name }} (FR)"{% if page.lang == "fr" %} aria-current="true"{% endif %}>FR</a>
+      <span aria-hidden="true">/</span>
+      <a href="{{ path | relative_url }}" lang="en" hreflang="en" aria-label="{{ site.data.strings.en.name }} (EN)"{% if page.lang == "en" %} aria-current="true"{% endif %}>EN</a>
     </nav>
   </header>
   <main id="content">

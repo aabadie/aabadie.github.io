@@ -74,8 +74,8 @@
   .top a { color: var(--ink); text-decoration: none; padding-block: .4rem; }
   .top a:hover, .top a[aria-current] { text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 3px; }
   .top-name { font-weight: 700; }
-  .top .languages { align-items: baseline; gap: 0 .9rem; font-size: .9375rem; }
-  .languages svg { align-self: center; margin-right: -.35rem; fill: none; stroke: currentColor; stroke-width: 1.5; }
+  .top .languages { align-items: baseline; gap: 0 .4rem; color: var(--soft); font-size: .9375rem; }
+  .languages svg { align-self: center; margin-right: .15rem; fill: none; stroke: var(--ink); stroke-width: 1.5; }
   .languages a:not([aria-current]) { color: var(--soft); }
 
   .arena { background: var(--mask); color: var(--silk); }
