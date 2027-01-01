@@ -28,6 +28,10 @@
       url: https://github.com/RIOT-OS/RIOT
       language: C
       text: Drivers, board support, build system and testing. More than 1,200 merged pull requests.
+    - name: Ariel OS
+      url: https://github.com/ariel-os/ariel-os
+      language: Rust
+      text: A secure, memory-safe operating system for the Internet of Things. I add support for new boards.
     - name: Murdock
       url: https://github.com/murdock-ng/murdock
       language: Python

@@ -28,6 +28,10 @@
       url: https://github.com/RIOT-OS/RIOT
       language: C
       text: Pilotes, support de cartes, système de compilation et tests. Plus de 1&nbsp;200 pull requests fusionnées.
+    - name: Ariel OS
+      url: https://github.com/ariel-os/ariel-os
+      language: Rust
+      text: Un système d'exploitation sûr et basse consommation pour l'Internet des objets. J'y ajoute la prise en charge de nouvelles cartes.
     - name: Murdock
       url: https://github.com/murdock-ng/murdock
       language: Python
