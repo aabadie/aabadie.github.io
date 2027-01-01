@@ -56,6 +56,8 @@
     gap: .25rem 2rem; padding: 1rem var(--gutter); max-width: 72rem; margin-inline: auto;
   }
   .top nav { display: flex; flex-wrap: wrap; gap: 0 clamp(1rem, 4vw, 1.5rem); }
+  @media (min-width: 52rem) { .top nav:first-of-type { margin-left: auto; } }
+  @media (max-width: 51.99rem) { .top nav:first-of-type { order: 1; flex-basis: 100%; } }
   .foot { max-width: 72rem; margin: clamp(4rem, 9vw, 7rem) auto 0; padding: 1.5rem var(--gutter) 3rem; }
   .area, .year {
     display: grid; gap: 1rem 3rem; padding-block: 2.25rem; border-top: 1px solid var(--line);
@@ -72,6 +74,8 @@
   .top a { color: var(--ink); text-decoration: none; padding-block: .4rem; }
   .top a:hover, .top a[aria-current] { text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 3px; }
   .top-name { font-weight: 700; }
+  .top .languages { gap: 0 .9rem; font-size: .9375rem; }
+  .languages a:not([aria-current]) { color: var(--soft); }
 
   .arena { background: var(--mask); color: var(--silk); }
   .arena canvas { display: block; width: 100%; height: clamp(15rem, min(38vw, 52svh), 30rem); touch-action: manipulation; cursor: crosshair; }

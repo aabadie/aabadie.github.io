@@ -28,7 +28,7 @@ plugins:
 
 defaults:
   - scope: { path: "" }
-    values: { layout: default }
+    values: { layout: default, lang: en, translated: true }
 
 exclude:
   - Gemfile

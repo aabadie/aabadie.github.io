@@ -1,5 +1,5 @@
-<!doctype html>
-<html lang="{{ site.lang }}">
+{% assign t = site.data.strings[page.lang] %}<!doctype html>
+<html lang="{{ page.lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,24 +8,37 @@
   <link rel="preload" href="{{ '/assets/fonts/bricolage-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
   {% seo %}
+{%- if page.translated %}
+  {%- assign path = page.url %}
+  {%- if page.lang == "fr" %}{% assign path = page.url | remove_first: "/fr" %}{% endif %}
+  <link rel="alternate" hreflang="en" href="{{ path | absolute_url }}">
+  <link rel="alternate" hreflang="fr" href="{{ path | prepend: '/fr' | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ path | absolute_url }}">
+{%- else %}
+  {%- assign path = "/" %}
+{%- endif %}
 </head>
 <body>
-  <a class="skip" href="#content">Skip to content</a>
+  <a class="skip" href="#content">{{ t.skip }}</a>
   <header class="top">
-    <a class="top-name" href="{{ '/' | relative_url }}">Alexandre Abadie</a>
-    <nav aria-label="Main">
-      <a href="{{ '/#work' | relative_url }}">Work</a>
-      <a href="{{ '/publications/' | relative_url }}"{% if page.url == '/publications/' %} aria-current="page"{% endif %}>Publications</a>
-      <a href="{{ '/teaching/' | relative_url }}"{% if page.url == '/teaching/' %} aria-current="page"{% endif %}>Teaching</a>
-      <a href="{{ '/talks/' | relative_url }}"{% if page.url == '/talks/' %} aria-current="page"{% endif %}>Talks</a>
+    <a class="top-name" href="{{ '/' | prepend: t.base | relative_url }}">Alexandre Abadie</a>
+    <nav aria-label="{{ t.nav.label }}">
+      <a href="{{ '/#work' | prepend: t.base | relative_url }}">{{ t.nav.work }}</a>
+      <a href="{{ '/publications/' | prepend: t.base | relative_url }}"{% if path == '/publications/' %} aria-current="page"{% endif %}>{{ t.nav.publications }}</a>
+      <a href="{{ '/teaching/' | prepend: t.base | relative_url }}"{% if path == '/teaching/' %} aria-current="page"{% endif %}>{{ t.nav.teaching }}</a>
+      <a href="{{ '/talks/' | prepend: t.base | relative_url }}"{% if path == '/talks/' %} aria-current="page"{% endif %}>{{ t.nav.talks }}</a>
+    </nav>
+    <nav class="languages" aria-label="{{ t.language }}">
+      <a href="{{ path | relative_url }}" lang="en" hreflang="en"{% if page.lang == "en" %} aria-current="true"{% endif %}>English</a>
+      <a href="{{ path | prepend: '/fr' | relative_url }}" lang="fr" hreflang="fr"{% if page.lang == "fr" %} aria-current="true"{% endif %}>Français</a>
     </nav>
   </header>
   <main id="content">
 {{ content }}
   </main>
   <footer class="foot">
-    <p>Find me on
-      {% for link in site.links %}<a href="{{ link.url }}" rel="me">{{ link.name }}</a>{% unless forloop.last %}{% if forloop.rindex == 2 %} and {% else %}, {% endif %}{% endunless %}{% endfor %}.</p>
+    <p>{{ t.find_me }}
+      {% for link in site.links %}<a href="{{ link.url }}" rel="me">{{ link.name }}</a>{% unless forloop.last %}{% if forloop.rindex == 2 %} {{ t.and }} {% else %}, {% endif %}{% endunless %}{% endfor %}.</p>
   </footer>
 </body>
 </html>

@@ -1,0 +1,124 @@
+# French version of _data/en/work.yml: same entries, same order.
+- area: Systèmes d'exploitation pour petits objets
+  period: depuis 2015
+  summary: >-
+    RIOT est un système d'exploitation open source pour les microcontrôleurs
+    dotés de quelques kilooctets de mémoire. J'en suis le troisième contributeur
+    en nombre de commits.
+  projects:
+    - name: RIOT
+      url: https://github.com/RIOT-OS/RIOT
+      language: C
+      text: Pilotes, support de cartes, système de compilation et tests. Plus de 1&nbsp;200 pull requests fusionnées.
+    - name: Murdock
+      url: https://github.com/murdock-ng/murdock
+      language: Python
+      text: Un serveur d'intégration continue pour les projets GitHub, avec suivi des tâches en direct. J'en suis le principal contributeur.
+    - name: riotgen
+      url: https://github.com/aabadie/riot-generator
+      language: Python
+      text: Génère le squelette d'applications, de cartes et de pilotes pour RIOT.
+
+- area: Plateformes d'expérimentation
+  period: depuis 2016
+  summary: >-
+    FIT IoT-LAB permet à chacun de réserver de vrais nœuds sans fil et d'y
+    mener des expériences à distance. Je travaille sur les outils qui y donnent
+    accès et sur l'infrastructure qui la fait fonctionner.
+  projects:
+    - name: Plateforme IoT-LAB
+      url: https://github.com/iot-lab/iot-lab-testbed
+      language: Ansible et Python
+      text: Déploie une plateforme complète, sur plusieurs serveurs ou sur une seule machine Linux.
+    - name: Outils en ligne de commande IoT-LAB
+      url: https://github.com/iot-lab/cli-tools
+      language: Python
+      text: Réserver des nœuds, les programmer et gérer ses expériences depuis un terminal.
+
+- area: Enseignement
+  id: teaching
+  period: depuis 2018
+  summary: >-
+    J'enseigne l'Internet des objets et RIOT, à travers un MOOC, des formations
+    professionnelles pour Inria Academy et Cap'Tronic, et des cours en écoles
+    d'ingénieurs.
+  more:
+    text: Voir tous mes enseignements
+    url: /fr/teaching/
+  projects:
+    - name: "MOOC : L'Internet des Objets sur microcontrôleurs par la pratique"
+      url: https://www.fun-mooc.fr/en/courses/internet-things-microcontrollers-hands-course/
+      language: Français et anglais
+      text: Un cours en ligne de neuf semaines proposé par Inria sur la plateforme FUN. Je fais partie de l'équipe pédagogique.
+    - name: Cours RIOT
+      url: https://github.com/RIOT-OS/riot-course
+      language: Diapositives
+      text: Un cours de deux jours sur RIOT, de la première application au réseau, à LoRaWAN et à la sécurité.
+    - name: Notebooks de formation IoT-LAB
+      url: https://github.com/iot-lab/iot-lab-training
+      language: Notebooks Jupyter
+      text: Des exercices pratiques à exécuter sur la plateforme IoT-LAB, dont ceux du cours RIOT.
+
+- area: Essaims de robots
+  period: de 2022 à mai 2026
+  summary: >-
+    DotBot est un petit robot à roues pour la recherche et l'enseignement. Avec
+    l'équipe d'Inria, j'ai développé son firmware, le logiciel qui pilote les
+    robots depuis un ordinateur et les outils qui les reprogramment à distance,
+    par radio.
+  projects:
+    - name: Firmware DotBot
+      url: https://github.com/DotBots/DotBot-firmware
+      language: C
+      text: Les applications qui tournent sur les robots. 197 pull requests fusionnées.
+    - name: PyDotBot
+      url: https://github.com/DotBots/PyDotBot
+      language: Python
+      text: Piloter et suivre les robots depuis un ordinateur. 131 pull requests fusionnées.
+    - name: SwarmIT
+      url: https://github.com/DotBots/swarmit
+      language: Python et C
+      text: Transforme un ensemble de robots en une plateforme d'expérimentation partagée et programmable.
+
+- area: Python scientifique
+  period: de 2015 à 2018
+  summary: >-
+    J'ai contribué à des bibliothèques open source de calcul scientifique,
+    surtout à la façon dont Joblib enregistre et met en cache les données
+    volumineuses.
+  projects:
+    - name: Joblib
+      url: https://github.com/joblib/joblib
+      language: Python
+      text: Mise en cache et calcul parallèle. J'ai revu l'enregistrement des grands tableaux sur disque. 68 pull requests fusionnées.
+    - name: Nilearn
+      url: https://github.com/nilearn/nilearn
+      language: Python
+      text: Apprentissage automatique pour l'imagerie cérébrale. 36 pull requests fusionnées.
+    - name: joblib-s3
+      url: https://github.com/aabadie/joblib-s3
+      language: Python
+      text: Permet à Joblib de mettre ses résultats en cache sur Amazon S3.
+
+- area: Matériel
+  period: depuis 2023
+  summary: >-
+    Je conçois aussi des circuits imprimés, avec KiCad, et j'apprends les FPGA
+    avec des outils open source.
+  projects:
+    - name: Matériel DotBot
+      url: https://github.com/DotBots/DotBot-hardware
+      language: KiCad et FreeCAD
+      text: Les circuits imprimés et les pièces mécaniques du robot DotBot, conçus avec l'équipe.
+    - name: aabadie-pcb
+      url: https://github.com/aabadie/aabadie-pcb
+      language: KiCad et C
+      text: Mon premier circuit imprimé, et le code pour y faire tourner RIOT.
+    - name: Projets Go Board
+      url: https://github.com/aabadie/go-board-projects
+      language: Verilog
+      text: 30 projets FPGA, d'un bouton et une LED à un ordinateur RISC-V avec écran VGA.
+    - name: Placement et routage KiCad
+      url: https://github.com/aabadie/kicad-pnr-plugin
+      language: Python
+      text: Fixez les composants clés, routez les pistes critiques à la main et laissez l'outil faire le reste.

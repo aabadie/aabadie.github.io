@@ -1,0 +1,41 @@
+# French version of _data/en/experience.yml: same entries, same order.
+- role: Responsable technique, Slices IoT
+  organization: Inria Rennes
+  period: depuis 2026
+  text: >-
+    Slices IoT fait partie de SLICES-FR, le nœud français de l'infrastructure de
+    recherche européenne SLICES-RI.
+- role: Ingénieur de recherche, essaims de robots
+  organization: Inria Paris
+  period: de 2022 à 2026
+  text: J'ai travaillé sur le logiciel et le matériel de DotBot, un petit robot pour la recherche sur les essaims.
+- role: Ingénieur de recherche, Internet des objets
+  organization: Inria Saclay
+  period: de 2016 à 2022
+  text: >-
+    J'ai travaillé sur RIOT, un système d'exploitation open source pour
+    microcontrôleurs, et sur la plateforme d'expérimentation FIT IoT-LAB.
+- role: Ingénieur de recherche, Python scientifique
+  organization: Inria Saclay
+  period: de 2015 à 2016
+  text: >-
+    J'ai travaillé sur deux bibliothèques open source&nbsp;: Joblib, pour la mise
+    en cache et le calcul parallèle, et Nilearn, pour l'apprentissage automatique
+    sur des images du cerveau.
+- role: Ingénieur fondateur
+  organization: Therapixel
+  url: https://www.therapixel.com/
+  period: de 2012 à 2015
+  text: >-
+    Une startup d'imagerie médicale, issue d'Inria et créée en 2013. Je faisais
+    partie de l'équipe initiale de cinq personnes. Son premier produit permettait
+    aux chirurgiens de parcourir des images médicales au bloc opératoire sans
+    toucher d'écran.
+- role: Développeur logiciel
+  organization: Université de Rennes
+  period: de 2006 à 2012
+  text: >-
+    J'ai développé des plateformes logicielles pour la neurochirurgie guidée par
+    l'image. De 2010 à 2012, j'ai aussi travaillé sur
+    <a href="https://github.com/medInria/medInria-public">medInria</a>, une
+    application open source pour visualiser et traiter des images médicales.

@@ -36,6 +36,7 @@
       text: Book nodes, flash firmware and manage experiments from a terminal.
 
 - area: Teaching
+  id: teaching
   period: since 2018
   summary: >-
     I teach the Internet of Things and RIOT. My courses include a MOOC,
