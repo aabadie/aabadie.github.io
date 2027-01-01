@@ -10,7 +10,7 @@ from urllib.parse import unquote, urlsplit
 
 ROOT: Path = Path(__file__).resolve().parent.parent
 SITE: Path = ROOT / "_site"
-TRANSLATED: tuple[str, ...] = ("index.html", "publications/index.html", "teaching/index.html", "talks/index.html")
+TRANSLATED: tuple[str, ...] = ("index.html", "experience/index.html", "publications/index.html", "teaching/index.html", "talks/index.html")
 PAGES: tuple[str, ...] = (*TRANSLATED, *(f"fr/{name}" for name in TRANSLATED), "404.html")
 
 

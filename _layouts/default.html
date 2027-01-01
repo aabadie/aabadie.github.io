@@ -24,6 +24,7 @@
     <a class="top-name" href="{{ '/' | prepend: t.base | relative_url }}">Alexandre Abadie</a>
     <nav aria-label="{{ t.nav.label }}">
       <a href="{{ '/#work' | prepend: t.base | relative_url }}">{{ t.nav.work }}</a>
+      <a href="{{ '/experience/' | prepend: t.base | relative_url }}"{% if path == '/experience/' %} aria-current="page"{% endif %}>{{ t.nav.experience }}</a>
       <a href="{{ '/publications/' | prepend: t.base | relative_url }}"{% if path == '/publications/' %} aria-current="page"{% endif %}>{{ t.nav.publications }}</a>
       <a href="{{ '/teaching/' | prepend: t.base | relative_url }}"{% if path == '/teaching/' %} aria-current="page"{% endif %}>{{ t.nav.teaching }}</a>
       <a href="{{ '/talks/' | prepend: t.base | relative_url }}"{% if path == '/talks/' %} aria-current="page"{% endif %}>{{ t.nav.talks }}</a>

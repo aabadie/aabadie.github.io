@@ -6,6 +6,7 @@ en:
   nav:
     label: Main
     work: Work
+    experience: Experience
     publications: Publications
     teaching: Teaching
     talks: Talks
@@ -22,7 +23,6 @@ en:
     past: In the past, I also developed software and hardware for robot swarms, and medical imaging software.
     spread: Spread the robots out
     hint: Or pick a point on the board to send them there.
-    experience: Experience
     recent: Recent publications
     all_publications: See all COUNT publications
   publications:
@@ -39,6 +39,7 @@ fr:
   nav:
     label: Principale
     work: Projets
+    experience: Parcours
     publications: Publications
     teaching: Enseignement
     talks: Présentations
@@ -55,7 +56,6 @@ fr:
     past: Par le passé, j'ai aussi développé des logiciels et du matériel pour des essaims de robots, ainsi que des logiciels d'imagerie médicale.
     spread: Disperser les robots
     hint: Ou choisissez un point du circuit pour les y envoyer.
-    experience: Parcours
     recent: Publications récentes
     all_publications: Voir les COUNT publications
   publications:

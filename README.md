@@ -19,7 +19,7 @@ Then open http://localhost:4000.
 | What              | Where                                              |
 |-------------------|----------------------------------------------------|
 | Projects          | `_data/en/work.yml`, `_data/fr/work.yml`           |
-| Work experience   | `experience.yml` in both folders (section hidden while empty) |
+| Work experience   | `experience.yml` in both folders |
 | Teaching          | `teaching.yml` in both folders, material in `work.yml` |
 | Talks             | `talks.yml` in both folders, slides in `talks/`    |
 | Publications      | `python3 scripts/update_publications.py` (from HAL) |
