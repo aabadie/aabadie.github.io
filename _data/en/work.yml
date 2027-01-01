@@ -38,30 +38,6 @@
       language: Python
       text: A continuous integration server for GitHub projects, with live job status. I am its main contributor.
 
-- area: Teaching
-  id: teaching
-  period: since 2018
-  summary: >-
-    I teach the Internet of Things and RIOT. My courses include a MOOC,
-    professional training for Inria Academy and Cap'Tronic, and classes in
-    engineering schools.
-  more:
-    text: See all my teaching
-    url: /teaching/
-  projects:
-    - name: "MOOC: L'Internet des Objets sur microcontrôleurs par la pratique"
-      url: https://www.fun-mooc.fr/en/courses/internet-things-microcontrollers-hands-course/
-      language: French and English
-      text: A nine-week online course by Inria on the FUN platform. I am part of the course team.
-    - name: RIOT course
-      url: https://github.com/RIOT-OS/riot-course
-      language: Slides
-      text: A two-day course on RIOT, from the first application to networking, LoRaWAN and security.
-    - name: IoT-LAB training notebooks
-      url: https://github.com/iot-lab/iot-lab-training
-      language: Jupyter notebooks
-      text: Hands-on exercises that run on the IoT-LAB testbed, including those of the RIOT course.
-
 - area: Robot swarms
   period: 2022 to May 2026
   summary: >-
@@ -124,3 +100,27 @@
       url: https://github.com/aabadie/kicad-pnr-plugin
       language: Python
       text: Lock the key parts, route the critical nets by hand, and let the tool do the rest.
+
+- area: Teaching
+  id: teaching
+  period: since 2018
+  summary: >-
+    I teach the Internet of Things and RIOT. My courses include a MOOC,
+    professional training for Inria Academy and Cap'Tronic, and classes in
+    engineering schools.
+  more:
+    text: See all my teaching
+    url: /teaching/
+  projects:
+    - name: "MOOC: L'Internet des Objets sur microcontrôleurs par la pratique"
+      url: https://www.fun-mooc.fr/en/courses/internet-things-microcontrollers-hands-course/
+      language: French and English
+      text: A nine-week online course by Inria on the FUN platform. I am part of the course team.
+    - name: RIOT course
+      url: https://github.com/RIOT-OS/riot-course
+      language: Slides
+      text: A two-day course on RIOT, from the first application to networking, LoRaWAN and security.
+    - name: IoT-LAB training notebooks
+      url: https://github.com/iot-lab/iot-lab-training
+      language: Jupyter notebooks
+      text: Hands-on exercises that run on the IoT-LAB testbed, including those of the RIOT course.
