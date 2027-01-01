@@ -27,7 +27,6 @@ en:
     all_publications: See all COUNT publications
   publications:
     intro: Papers on robot swarms, low-power wireless and embedded systems, and earlier work on medical imaging. Most are free to read on HAL, the French open archive.
-    software: Software
   teaching:
     intro: I teach the Internet of Things and RIOT to professionals and engineering students, with exercises that run on real boards.
     material: Online course and material
@@ -60,7 +59,6 @@ fr:
     all_publications: Voir les COUNT publications
   publications:
     intro: Des articles sur les essaims de robots, les réseaux sans fil basse consommation et les systèmes embarqués, et des travaux plus anciens sur l'imagerie médicale. La plupart sont en accès libre sur HAL, l'archive ouverte française.
-    software: Logiciels
   teaching:
     intro: J'enseigne l'Internet des objets et RIOT à des professionnels et à des élèves ingénieurs, avec des exercices sur de vraies cartes.
     material: Cours en ligne et supports

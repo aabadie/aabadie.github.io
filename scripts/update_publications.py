@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh _data/publications.json from HAL, the French open archive."""
+"""Refresh _data/publications.json from HAL, the French open archive, without the software."""
 
 from __future__ import annotations
 
@@ -16,12 +16,13 @@ FIELDS: tuple[str, ...] = (
     "halId_s", "title_s", "authFullName_s", "producedDateY_i", "docType_s",
     "journalTitle_s", "conferenceTitle_s", "doiId_s", "files_s", "language_s",
 )
-KINDS: dict[str, str] = {"ART": "journal", "COMM": "conference", "SOFTWARE": "software"}
+KINDS: dict[str, str] = {"ART": "journal", "COMM": "conference"}
 
 
 def fetch() -> list[dict[str, Any]]:
     query: str = urllib.parse.urlencode({
         "q": f"authIdHal_s:{HAL_ID}",
+        "fq": "-docType_s:SOFTWARE",
         "rows": 500,
         "sort": "producedDate_tdate desc",
         "fl": ",".join(FIELDS),

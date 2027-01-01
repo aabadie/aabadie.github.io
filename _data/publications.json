@@ -205,57 +205,6 @@
     "pdf": "https://inria.hal.science/hal-05024604/file/a4-abadie-final.pdf"
   },
   {
-    "id": "hal-04699710",
-    "title": "DotBot-Firmware",
-    "authors": [
-      "Alexandre Abadie",
-      "Said Alvarado-Marin",
-      "Mališa Vučinić",
-      "Trifun Savić",
-      "Thomas Watteyne",
-      "Filip Maksimovic",
-      "Diego Badillo San Juan"
-    ],
-    "year": 2024,
-    "kind": "software",
-    "venue": "",
-    "lang": "und",
-    "url": "https://hal.science/hal-04699710",
-    "doi": null,
-    "pdf": null
-  },
-  {
-    "id": "hal-04699741",
-    "title": "PyDotBot",
-    "authors": [
-      "Alexandre Abadie",
-      "Mališa Vučinić",
-      "Filip Maksimovic",
-      "Said Alvarado-Marin"
-    ],
-    "year": 2024,
-    "kind": "software",
-    "venue": "",
-    "lang": "und",
-    "url": "https://hal.science/hal-04699741",
-    "doi": null,
-    "pdf": null
-  },
-  {
-    "id": "hal-04691947",
-    "title": "QrKey",
-    "authors": [
-      "Alexandre Abadie"
-    ],
-    "year": 2024,
-    "kind": "software",
-    "venue": "",
-    "lang": "und",
-    "url": "https://hal.science/hal-04691947",
-    "doi": null,
-    "pdf": null
-  },
-  {
     "id": "hal-04588852",
     "title": "Qrkey: Simply and Securely Controlling Swarm Robots",
     "authors": [

@@ -38,11 +38,10 @@
 
 <section class="wrap">
   <h2>{{ t.home.recent }}</h2>
-  {% assign papers = site.data.publications | where_exp: "p", "p.kind != 'software'" %}
   <ul class="pubs">
-    {% for p in papers limit: 4 %}{% include publication.html item=p year=true %}{% endfor %}
+    {% for p in site.data.publications limit: 4 %}{% include publication.html item=p year=true %}{% endfor %}
   </ul>
-  <p class="more"><a href="{{ '/publications/' | prepend: t.base | relative_url }}">{{ t.home.all_publications | replace: 'COUNT', papers.size }}</a></p>
+  <p class="more"><a href="{{ '/publications/' | prepend: t.base | relative_url }}">{{ t.home.all_publications | replace: 'COUNT', site.data.publications.size }}</a></p>
 </section>
 
 <script src="{{ '/assets/js/arena.js' | relative_url }}" type="module"></script>
