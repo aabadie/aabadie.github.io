@@ -22,9 +22,11 @@
 - area: Testbeds
   period: since 2016
   summary: >-
-    FIT IoT-LAB lets anyone book real wireless nodes and run experiments on
-    them remotely. I work on the tools people use to reach it and on the
-    infrastructure behind it.
+    IoT-LAB lets anyone book real wireless nodes and run experiments on them
+    remotely. It is a precursor testbed of SLICES-FR, the French node of the
+    European research infrastructure <a href="https://www.slices-ri.eu/">SLICES-RI</a>.
+    I work on the tools people use to reach it and on the infrastructure behind
+    it.
   projects:
     - name: IoT-LAB testbed
       url: https://github.com/iot-lab/iot-lab-testbed
