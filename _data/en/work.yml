@@ -65,9 +65,10 @@
 - area: Robot swarms
   period: 2022 to May 2026
   summary: >-
-    DotBot is a small wheeled robot for research and education. With the team at
-    Inria, I developed its firmware, the software that controls the robots from
-    a computer, and the tools that reprogram them over the air.
+    DotBot is a small wheeled robot for research and education. I developed it
+    with the <a href="https://aio.inria.fr/">AIO team</a> at Inria Paris: its
+    firmware, the software that controls the robots from a computer, and the
+    tools that reprogram them over the air.
   projects:
     - name: DotBot firmware
       url: https://github.com/DotBots/DotBot-firmware
