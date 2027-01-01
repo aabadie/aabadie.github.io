@@ -2,11 +2,13 @@
 - area: Plateformes d'expérimentation
   period: depuis 2016
   summary: >-
-    IoT-LAB permet à chacun de réserver de vrais nœuds sans fil et d'y mener des
-    expériences à distance. C'est un précurseur de SLICES-FR, le nœud
-    français de l'infrastructure de recherche européenne
-    <a href="https://www.slices-ri.eu/">SLICES-RI</a>. Je travaille sur les outils
-    qui donnent accès à la plateforme et sur l'infrastructure qui la fait fonctionner.
+    <a href="https://slices-fr.eu/">SLICES-FR</a> est le nœud français de
+    l'infrastructure de recherche européenne <a href="https://www.slices-ri.eu/">SLICES-RI</a>.
+    Nous construisons SLICES-FR en intégrant des plateformes existantes&nbsp;:
+    Grid'5000, IoT-LAB et CorteXlab. Je suis responsable technique de sa partie
+    Internet des objets et de son site de Rennes. Je travaille aussi sur IoT-LAB,
+    où chacun peut réserver de vrais équipements sans fil et y mener des
+    expériences à distance.
   projects:
     - name: Plateforme IoT-LAB
       url: https://github.com/iot-lab/iot-lab-testbed

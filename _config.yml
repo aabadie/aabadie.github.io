@@ -1,5 +1,5 @@
 title: Alexandre Abadie
-tagline: Technical lead for Slices IoT at Inria
+tagline: Technical lead for SLICES-FR IoT at Inria
 description: >-
   Alexandre Abadie develops and maintains large-scale experimental testbeds,
   along with open source tools and firmware for the Internet of Things at Inria.
@@ -28,7 +28,15 @@ plugins:
 
 defaults:
   - scope: { path: "" }
-    values: { layout: default, lang: en, translated: true }
+    values:
+      layout: default
+      lang: en
+      translated: true
+      image:
+        path: /assets/share.png
+        width: 1200
+        height: 630
+        alt: A green circuit board with small robots on its tracks, above the name Alexandre Abadie
 
 exclude:
   - Gemfile

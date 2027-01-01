@@ -2,11 +2,12 @@
 - area: Testbeds
   period: since 2016
   summary: >-
-    IoT-LAB lets anyone book real wireless nodes and run experiments on them
-    remotely. It is a precursor testbed of SLICES-FR, the French node of the
-    European research infrastructure <a href="https://www.slices-ri.eu/">SLICES-RI</a>.
-    I work on the tools people use to reach it and on the infrastructure behind
-    it.
+    <a href="https://slices-fr.eu/">SLICES-FR</a> is the French node of the European
+    research infrastructure <a href="https://www.slices-ri.eu/">SLICES-RI</a>. We are
+    building SLICES-FR by integrating existing testbeds: Grid'5000, IoT-LAB and
+    CorteXlab. I am the technical lead of its Internet of Things side and of its
+    Rennes site. I also work on IoT-LAB itself, where anyone can book real
+    wireless nodes and run experiments on them remotely.
   projects:
     - name: IoT-LAB testbed
       url: https://github.com/iot-lab/iot-lab-testbed
