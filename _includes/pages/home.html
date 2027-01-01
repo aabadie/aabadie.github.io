@@ -12,18 +12,6 @@
   </div>
 </section>
 
-{% if data.experience.size > 0 %}
-<section class="wrap">
-  <h2>{{ t.home.experience }}</h2>
-  {% for e in data.experience %}
-  <article class="area">
-    <header><h3>{{ e.role }}</h3><p class="period">{{ e.period }}</p></header>
-    <div><p class="area-summary">{% if e.url %}<a href="{{ e.url }}">{{ e.organization }}</a>{% else %}{{ e.organization }}{% endif %}</p><p>{{ e.text }}</p></div>
-  </article>
-  {% endfor %}
-</section>
-{% endif %}
-
 <section class="wrap" id="work">
   <h2>{{ t.nav.work }}</h2>
   {% for a in data.work %}
@@ -47,6 +35,18 @@
   </article>
   {% endfor %}
 </section>
+
+{% if data.experience.size > 0 %}
+<section class="wrap">
+  <h2>{{ t.home.experience }}</h2>
+  {% for e in data.experience %}
+  <article class="area">
+    <header><h3>{{ e.role }}</h3><p class="period">{{ e.period }}</p></header>
+    <div><p class="area-summary">{% if e.url %}<a href="{{ e.url }}">{{ e.organization }}</a>{% else %}{{ e.organization }}{% endif %}</p><p>{{ e.text }}</p></div>
+  </article>
+  {% endfor %}
+</section>
+{% endif %}
 
 <section class="wrap">
   <h2>{{ t.home.recent }}</h2>
