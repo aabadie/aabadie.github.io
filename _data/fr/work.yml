@@ -1,4 +1,22 @@
 # French version of _data/en/work.yml: same entries, same order.
+- area: Plateformes d'expérimentation
+  period: depuis 2016
+  summary: >-
+    IoT-LAB permet à chacun de réserver de vrais nœuds sans fil et d'y mener des
+    expériences à distance. C'est un précurseur de SLICES-FR, le nœud
+    français de l'infrastructure de recherche européenne
+    <a href="https://www.slices-ri.eu/">SLICES-RI</a>. Je travaille sur les outils
+    qui donnent accès à la plateforme et sur l'infrastructure qui la fait fonctionner.
+  projects:
+    - name: Plateforme IoT-LAB
+      url: https://github.com/iot-lab/iot-lab-testbed
+      language: Ansible et Python
+      text: Déploie une plateforme complète, sur plusieurs serveurs ou sur une seule machine Linux.
+    - name: Outils en ligne de commande IoT-LAB
+      url: https://github.com/iot-lab/cli-tools
+      language: Python
+      text: Réserver des nœuds, les programmer et gérer ses expériences depuis un terminal.
+
 - area: Systèmes d'exploitation pour petits objets
   period: depuis 2015
   summary: >-
@@ -18,24 +36,6 @@
       url: https://github.com/aabadie/riot-generator
       language: Python
       text: Génère le squelette d'applications, de cartes et de pilotes pour RIOT.
-
-- area: Plateformes d'expérimentation
-  period: depuis 2016
-  summary: >-
-    IoT-LAB permet à chacun de réserver de vrais nœuds sans fil et d'y mener des
-    expériences à distance. C'est un précurseur de SLICES-FR, le nœud
-    français de l'infrastructure de recherche européenne
-    <a href="https://www.slices-ri.eu/">SLICES-RI</a>. Je travaille sur les outils
-    qui donnent accès à la plateforme et sur l'infrastructure qui la fait fonctionner.
-  projects:
-    - name: Plateforme IoT-LAB
-      url: https://github.com/iot-lab/iot-lab-testbed
-      language: Ansible et Python
-      text: Déploie une plateforme complète, sur plusieurs serveurs ou sur une seule machine Linux.
-    - name: Outils en ligne de commande IoT-LAB
-      url: https://github.com/iot-lab/cli-tools
-      language: Python
-      text: Réserver des nœuds, les programmer et gérer ses expériences depuis un terminal.
 
 - area: Enseignement
   id: teaching

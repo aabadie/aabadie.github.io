@@ -1,4 +1,22 @@
 # One entry per area, in display order. Contribution counts: December 2026.
+- area: Testbeds
+  period: since 2016
+  summary: >-
+    IoT-LAB lets anyone book real wireless nodes and run experiments on them
+    remotely. It is a precursor testbed of SLICES-FR, the French node of the
+    European research infrastructure <a href="https://www.slices-ri.eu/">SLICES-RI</a>.
+    I work on the tools people use to reach it and on the infrastructure behind
+    it.
+  projects:
+    - name: IoT-LAB testbed
+      url: https://github.com/iot-lab/iot-lab-testbed
+      language: Ansible and Python
+      text: Deploys a complete testbed, on several hosts or on a single Linux machine.
+    - name: IoT-LAB CLI tools
+      url: https://github.com/iot-lab/cli-tools
+      language: Python
+      text: Book nodes, flash firmware and manage experiments from a terminal.
+
 - area: Operating systems for small devices
   period: since 2015
   summary: >-
@@ -18,24 +36,6 @@
       url: https://github.com/aabadie/riot-generator
       language: Python
       text: Generates the skeleton of RIOT applications, boards and drivers.
-
-- area: Testbeds
-  period: since 2016
-  summary: >-
-    IoT-LAB lets anyone book real wireless nodes and run experiments on them
-    remotely. It is a precursor testbed of SLICES-FR, the French node of the
-    European research infrastructure <a href="https://www.slices-ri.eu/">SLICES-RI</a>.
-    I work on the tools people use to reach it and on the infrastructure behind
-    it.
-  projects:
-    - name: IoT-LAB testbed
-      url: https://github.com/iot-lab/iot-lab-testbed
-      language: Ansible and Python
-      text: Deploys a complete testbed, on several hosts or on a single Linux machine.
-    - name: IoT-LAB CLI tools
-      url: https://github.com/iot-lab/cli-tools
-      language: Python
-      text: Book nodes, flash firmware and manage experiments from a terminal.
 
 - area: Teaching
   id: teaching
