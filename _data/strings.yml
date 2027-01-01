@@ -19,7 +19,7 @@ en:
   video_of: Video of
   video: Video
   home:
-    intro: At Inria Rennes, I am the technical lead of the Internet of Things side of SLICES-FR, and of its Rennes site. I develop and maintain large-scale experimental testbeds, along with open source tools and firmware.
+    intro: At Inria Rennes, I am the technical lead of the Internet of Things side of SLICES-FR, and of its future IoT site in Rennes. I develop and maintain large-scale experimental testbeds, along with open source tools and firmware.
     past: In the past, I also developed software and hardware for robot swarms, and medical imaging software.
     spread: Spread the robots out
     hint: Or pick a point on the board to send them there.
@@ -51,7 +51,7 @@ fr:
   video_of: Vidéo de
   video: Vidéo
   home:
-    intro: Chez Inria, à Rennes, je suis responsable technique de la partie Internet des objets de SLICES-FR et de son site de Rennes. Je développe et maintiens des plateformes d'expérimentation à grande échelle, ainsi que des outils et des firmwares open source.
+    intro: Chez Inria, à Rennes, je suis responsable technique de la partie Internet des objets de SLICES-FR et de son futur site IoT rennais. Je développe et maintiens des plateformes d'expérimentation à grande échelle, ainsi que des outils et des firmwares open source.
     past: Par le passé, j'ai aussi développé des logiciels et du matériel pour des essaims de robots, ainsi que des logiciels d'imagerie médicale.
     spread: Disperser les robots
     hint: Ou choisissez un point du circuit pour les y envoyer.

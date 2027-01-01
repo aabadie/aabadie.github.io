@@ -1,12 +1,12 @@
 # French version of _data/en/experience.yml: same entries, same order.
-- role: Responsable technique, SLICES-FR IoT et site de Rennes
+- role: Responsable technique, SLICES-FR IoT
   organization: Inria Rennes
   period: depuis 2026
   text: >-
     Nous réunissons les plateformes Grid'5000, IoT-LAB et CorteXlab au sein de
     SLICES-FR, le nœud français de l'infrastructure de recherche européenne
     SLICES-RI. Je dirige les travaux techniques de la partie Internet des objets
-    et du site de Rennes.
+    et du futur site IoT de Rennes.
 - role: Ingénieur de recherche, essaims de robots
   organization: Inria Paris
   period: de 2022 à 2026

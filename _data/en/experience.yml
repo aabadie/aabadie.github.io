@@ -1,11 +1,12 @@
 # Shown on the Experience page, most recent first.
-- role: Technical lead, SLICES-FR IoT and Rennes site
+- role: Technical lead, SLICES-FR IoT
   organization: Inria Rennes
   period: since 2026
   text: >-
     We are bringing the Grid'5000, IoT-LAB and CorteXlab testbeds together in
     SLICES-FR, the French node of the European research infrastructure SLICES-RI.
-    I lead the technical work on the Internet of Things side and on the Rennes site.
+    I lead the technical work on the Internet of Things side and on the future IoT
+    site in Rennes.
 - role: Research engineer, robot swarms
   organization: Inria Paris
   period: 2022 to 2026
